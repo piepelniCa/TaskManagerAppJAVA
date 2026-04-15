@@ -112,4 +112,7 @@ GitHub: https://github.com/piepelniCa
 
 ---
 
-🔥 This is my first Java project.
+## 🎯 Purpose
+
+This project was created as part of my transition into IT and to practice Java fundamentals, file handling, and problem
+solving.
